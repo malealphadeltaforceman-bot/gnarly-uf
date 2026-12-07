@@ -1,5 +1,5 @@
 # gnARly (University of Florida edition, prototype)
-© 2026 d.plomatic robotics LLC. Company site: https://malealphadeltaforceman-bot.github.io/dplomatic-site/
+© 2026 d.plomatic robotics LLC: Johnny Godowski (robotics & science education) and David Patchanian (marketing & media systems production). Company site: https://malealphadeltaforceman-bot.github.io/dplomatic-site/
 
 This edition is a **proposed companion module** for EML 6281 Geometry of Mechanisms and Robots I, taught by Prof. Carl Crane in the University of Florida Department of Mechanical & Aerospace Engineering (Herbert Wertheim College of Engineering). It is an independent educational prototype, not official University of Florida or course material.
 
